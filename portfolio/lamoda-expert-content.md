@@ -12,11 +12,12 @@ I developed the content strategy, built a network of subject matter experts and 
 
 The business objective was employer branding rather than selling software. But the content marketing challenge was a familiar one for a B2B technology company: how do you reach a technically sophisticated audience, earn its trust through useful content and keep producing that content at scale?
 
-| ~100 conference talks | 53 articles | 22 podcasts |
-| --- | --- | --- |
-| **1.15M+ recorded content exposures** | **70% awareness among Go developers in 3 years¹** | **150+ technical speakers coached** |
-
-*¹ Historical survey result, recalled by the author; see the results section for context.*
+| Content Engine | Marketing & Business Impact |
+| :--- | :--- |
+| **100** conference talks | **1.15M+** content exposures |
+| **53** articles | **2K → 580K** annual content exposures |
+| **22** podcasts | **70%** awareness within a target developer segment in 3 years |
+| **150+** technical speakers coached | **10** inbound CVs per month via owned media |
 
 **In this case:** [Audience & strategy](#1-three-developers-in-a-basement) · [Expert network](#2-before-we-had-a-blog-we-needed-speakers) · [Editorial production](#3-from-conference-talks-to-a-publishing-program) · [Operating model & distribution](#4-how-the-content-engine-worked) · [Technical content examples](#5-what-we-created) · [Results](#6-what-changed) · [Succession](#7-building-something-that-outlasted-me)
 
